@@ -1,0 +1,14 @@
+name: Feature Request
+description: Propose a new feature for Antlers Toolbox
+title: "[Feature Request]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antlers Toolbox Feature Request
+  - type: textarea
+    id: feature-description
+    attributes:
+      label: Feature Description
+    validations:
+      required: true
